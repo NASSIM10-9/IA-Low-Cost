@@ -1,0 +1,113 @@
+[
+  {
+    "id": "faq_001",
+    "tags": ["inscription", "scolarité", "certificat"],
+    "category": "certificat_scolarite",
+    "question_fr": "Comment obtenir un certificat de scolarité ?",
+    "question_ar": "كيف أحصل على شهادة التسجيل؟",
+    "answer_fr": "Pour obtenir un certificat de scolarité : 1) Connectez-vous à votre espace étudiant. 2) Allez dans la section 'Documents' puis 'Demande d'attestation'. 3) Remplissez le formulaire et téléchargez le PDF. Le certificat est généralement disponible sous 24-48h.",
+    "answer_ar": "للحصول على شهادة التسجيل: 1) قم بتسجيل الدخول إلى مساحتك الطلابية. 2) اذهب إلى قسم 'الوثائق' ثم 'طلب شهادة'. 3) املأ النموذج وقم بتحميل ملف PDF. عادة ما تكون الشهادة متاحة خلال 24-48 ساعة.",
+    "steps": [
+      "Se connecter à l'espace étudiant",
+      "Aller à 'Documents' -> 'Demande d'attestation'",
+      "Remplir le formulaire en ligne",
+      "Télécharger le PDF généré"
+    ],
+    "documents": [
+      "Carte étudiante (numéro)",
+      "Justificatif d'identité"
+    ],
+    "frequency": 200,
+    "last_updated": "2025-01-15",
+    "region": "fst_un",
+    "attachments": []
+  },
+  {
+    "id": "faq_002",
+    "tags": ["inscription", "nouveau", "première année"],
+    "category": "inscription",
+    "question_fr": "Comment faire une pré-inscription en ligne ?",
+    "question_ar": "كيف أقوم بالتسجيل المسبق عبر الإنترنت؟",
+    "answer_fr": "Pour la pré-inscription : 1) Accédez au portail étudiant. 2) Remplissez le formulaire de pré-inscription avec vos informations (bac, photos, CNI). 3) Téléchargez les documents requis. 4) Validez votre dossier. Vous recevrez une confirmation par email.",
+    "answer_ar": "للتسجيل المسبق: 1) قم بالوصول إلى البوابة الطلابية. 2) املأ نموذج التسجيل المسبق بمعلوماتك (البكالوريا، الصور، بطاقة الهوية). 3) قم بتحميل الوثائق المطلوبة. 4) تحقق من ملفك. سوف تتلقى تأكيداً عبر البريد الإلكتروني.",
+    "steps": [
+      "Accéder au portail étudiant",
+      "Remplir le formulaire de pré-inscription",
+      "Télécharger les documents (bac, photos, CNI)",
+      "Valider et confirmer"
+    ],
+    "documents": [
+      "Baccalauréat (copie)",
+      "2 photos d'identité",
+      "CNI ou passeport",
+      "Justificatif de domicile"
+    ],
+    "frequency": 150,
+    "last_updated": "2025-01-15",
+    "region": "fst_un",
+    "attachments": []
+  },
+  {
+    "id": "faq_003",
+    "tags": ["notes", "relevé", "bulletin"],
+    "category": "releve_notes",
+    "question_fr": "Comment obtenir mon relevé de notes ?",
+    "question_ar": "كيف أحصل على كشف النقاط؟",
+    "answer_fr": "Pour obtenir votre relevé de notes : 1) Connectez-vous à votre espace étudiant. 2) Allez dans la section 'Notes' ou 'Bulletins'. 3) Sélectionnez le semestre souhaité. 4) Téléchargez le PDF. Pour une version officielle, demandez-la au secrétariat.",
+    "answer_ar": "للحصول على كشف النقاط: 1) قم بتسجيل الدخول إلى مساحتك الطلابية. 2) اذهب إلى قسم 'الدرجات' أو 'النشرات'. 3) اختر الفصل الدراسي المطلوب. 4) قم بتحميل ملف PDF. للحصول على نسخة رسمية، اطلبها من السكرتارية.",
+    "steps": [
+      "Se connecter à l'espace étudiant",
+      "Section 'Notes' ou 'Bulletins'",
+      "Sélectionner le semestre",
+      "Télécharger le PDF"
+    ],
+    "documents": [],
+    "frequency": 180,
+    "last_updated": "2025-01-15",
+    "region": "fst_un",
+    "attachments": []
+  },
+  {
+    "id": "faq_004",
+    "tags": ["calendrier", "examen", "dates"],
+    "category": "calendrier",
+    "question_fr": "Quand sont les examens de fin de semestre ?",
+    "question_ar": "متى تكون امتحانات نهاية الفصل الدراسي؟",
+    "answer_fr": "Les examens ont généralement lieu en décembre (semestre 1) et en mai-juin (semestre 2). Consultez le calendrier universitaire sur le site web ou contactez votre département pour les dates exactes de votre filière.",
+    "answer_ar": "عادة ما تكون الامتحانات في ديسمبر (الفصل الأول) وفي مايو-يونيو (الفصل الثاني). راجع التقويم الجامعي على الموقع الإلكتروني أو اتصل بقسمك للحصول على التواريخ الدقيقة لتخصصك.",
+    "steps": [
+      "Consulter le calendrier universitaire en ligne",
+      "Vérifier les dates pour votre filière",
+      "Contacter le secrétariat si besoin"
+    ],
+    "documents": [],
+    "frequency": 140,
+    "last_updated": "2025-01-15",
+    "region": "fst_un",
+    "attachments": []
+  },
+  {
+    "id": "faq_005",
+    "tags": ["bibliothèque", "livre", "emprunt"],
+    "category": "bibliotheque",
+    "question_fr": "Comment emprunter un livre à la bibliothèque ?",
+    "question_ar": "كيف أستعير كتاباً من المكتبة؟",
+    "answer_fr": "Pour emprunter un livre : 1) Présentez votre carte étudiante à la bibliothèque. 2) Recherchez le livre dans le catalogue. 3) Vous pouvez emprunter jusqu'à 3 livres pour 2 semaines. 4) Le renouvellement est possible si le livre n'est pas réservé.",
+    "answer_ar": "لاستعارة كتاب: 1) قدم بطاقة الطالب في المكتبة. 2) ابحث عن الكتاب في الكتالوج. 3) يمكنك استعارة ما يصل إلى 3 كتب لمدة أسبوعين. 4) التجديد ممكن إذا لم يكن الكتاب محجوزاً.",
+    "steps": [
+      "Présenter la carte étudiante",
+      "Rechercher le livre dans le catalogue",
+      "Demander l'emprunt au bibliothécaire",
+      "Respecter la date de retour"
+    ],
+    "documents": [
+      "Carte étudiante"
+    ],
+    "frequency": 95,
+    "last_updated": "2025-01-15",
+    "region": "fst_un",
+    "attachments": []
+  }
+]
+
+
